@@ -1,0 +1,15 @@
+{
+  "name": "destypc-github-profile",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "README do perfil github.com/destypc (mesmo sistema visual do README da LZdev)",
+  "scripts": {
+    "images": "python scripts/images.py",
+    "build": "node scripts/build.mjs",
+    "metrics": "python scripts/metrics.py"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
